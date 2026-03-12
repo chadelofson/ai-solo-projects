@@ -1,8 +1,8 @@
 import { Module } from '@nestjs/common';
 import { PollyglotService } from './pollyglot.service';
-import { OpenAiModule } from '../openai/openai.module'
+import { PollyglotController } from './pollyglot.controller';
 @Module({
-  providers: [PollyglotService]
-  imports: [OpenAiModule]
+  controllers: [PollyglotController],
+  providers: [PollyglotService],
 })
 export class PollyglotModule {}
