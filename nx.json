@@ -11,7 +11,7 @@
     ],
     "sharedGlobals": ["{workspaceRoot}/.github/workflows/ci.yml"]
   },
-  "nxCloudId": "69ad25a82273423bd935292f",
+  "nxCloudId": "69b27af274b793c0c41fa1a9",
   "plugins": [
     {
       "plugin": "@nx/webpack/plugin",
@@ -24,12 +24,7 @@
         "serveStaticTargetName": "serve-static"
       }
     },
-    {
-      "plugin": "@nx/eslint/plugin",
-      "options": {
-        "targetName": "lint"
-      }
-    },
+    { "plugin": "@nx/eslint/plugin", "options": { "targetName": "lint" } },
     {
       "plugin": "@nx/vitest",
       "options": {
