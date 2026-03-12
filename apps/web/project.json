@@ -1,0 +1,27 @@
+{
+  "name": "web",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/web/src",
+  "projectType": "application",
+  "targets": {
+    "dev": {
+      "command": "npm run dev",
+      "options": {
+        "cwd": "apps/web",
+      },
+      "dependsOn": ["api:serve"]
+    },
+    "build": {
+      "command": "npm run build",
+      "options": {
+        "cwd": "apps/web"
+      }
+    },
+    "start": {
+      "command": "npm run start",
+      "options": {
+        "cwd": "apps/web"
+      }
+    }
+  }
+}
